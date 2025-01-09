@@ -4,9 +4,9 @@ Welcome to the Job-Seeker wiki!
 
 To get started and complete the certification, follow the comprehensive guide provided in the documentation. It covers all the steps you need to take:
 
-  [![Join whatsapp Group](https://img.shields.io/badge/Join%20Whatsapp-blue?style=for-the-badge&logo=join-group)](https://chat.whatsapp.com/KhPot5t1pbAAS2V8fl7OdE)
+  [![Join whatsapp Group](https://img.shields.io/badge/Join%20Whatsapp-blue?style=for-the-badge&logo=join-group)]()
+### 🚀 Get Started with Learning https://www.youtube.com/watch?v=bEkbNGUzQME&list=PLKE_22Jx497twaT62Qv9DAiagynP4dAYV&index=2&ab_channel=TJR
 
-### 🚀 Get Started with Learning
 
 1. **Follow the Course**
    - Now, follow the steps outlined in the documentation. Here's a brief overview:
